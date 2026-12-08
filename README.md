@@ -1,4 +1,4 @@
-# ECO-3630-Mobile-Money 
+# Who is unbanked, and does mobile money help women?
 
 This project asks who remains unbanked globally and whether mobile money helps close the gender gap in account ownership. It measures gaps (male minus female ownership in percentage points) across any account, traditional financial institution accounts, and mobile money accounts. As well as testing whether gender differences persist after accounting for income quintile, education, age, and country fixed effects.
 
